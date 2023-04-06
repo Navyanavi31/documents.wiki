@@ -2,4 +2,5 @@
 
 1. Freestyle 
 2. Pipeline 
-      *  Scripted Pipeline     * Declarative Pipeline
+      * Scripted Pipeline     
+      * Declarative Pipeline
