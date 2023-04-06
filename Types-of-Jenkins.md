@@ -2,5 +2,5 @@
 
 1. Freestyle 
 2. Pipeline 
-      * Scripted Pipeline     
+      * Scripted Pipeline: It uses the groovy(JVM-based) language to create a pipeline as code.     
       * Declarative Pipeline
